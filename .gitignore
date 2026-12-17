@@ -1,0 +1,16 @@
+# Build outputs
+filesentinel
+filesentinel.exe
+*.o
+*.obj
+*.out
+
+# Runtime data (do not commit local monitoring state)
+filesentinel.baseline
+filesentinel.events
+
+# Editor / operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
